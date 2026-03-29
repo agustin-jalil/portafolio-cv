@@ -84,8 +84,8 @@ export default function CVPage() {
                 >
                   <Globe className="size-3.5" />
                   Portfolio
-                </a>
-              </div> */}
+                </a> */}
+              </div>
             </div>
           </header>
 
